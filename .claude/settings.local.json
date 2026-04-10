@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(/c/Program Files/Python39/python:*)",
+      "Bash(node:*)",
+      "Bash(\"/c/Program Files/Python39/python\" --version)",
+      "Bash('/c/Program Files/Python39/python' C:/Users/ADMIN/AppData/Local/Temp/write_de.py)",
+      "Bash(bash /tmp/test_heredoc.sh)",
+      "Bash(bash /tmp/test2.sh)"
+    ]
+  }
+}
