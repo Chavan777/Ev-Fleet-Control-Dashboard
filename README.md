@@ -172,7 +172,7 @@ Recommended:
 
 ## 👨‍💻 Author
 
-**Nitin Chavan 
+**Nitin Chavan --
  PradeepBharade **
 GitHub: https://github.com/Chavan777 &&
 https://github.com/PradeepBharade
