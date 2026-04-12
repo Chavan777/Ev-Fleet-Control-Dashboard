@@ -166,7 +166,7 @@ Recommended:
 
 * 🔗 Vite Docs: https://vitejs.dev
 * 🔗 React Docs: https://react.dev
-* 🔗 Vercel: https://vercel.com
+
 
 ---
 
